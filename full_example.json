@@ -1,5 +1,5 @@
 {
-    "schema_version": "2.0.0",
+    "schema_version": "2.1.0",
     "event": {
         "name": "Summer Splash 2026",
         "dogsportphoto_code": "1234",
@@ -22,11 +22,13 @@
                 "cameras": [
                     {
                         "model": "Z8",
-                        "serial": "3006404"
+                        "serial": "3006404",
+                        "offset": 1.5
                     },
                     {
                         "model": "Z9",
-                        "serial": "3006405"
+                        "serial": "3006405",
+                        "offset": -0.75
                     }
                 ]
             }
