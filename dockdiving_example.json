@@ -1,5 +1,5 @@
 {
-    "schema_version": "2.0.0",
+    "schema_version": "2.1.0",
     "event": {
         "name": "Maple Valley Days",
         "start_date": "2026-06-14",
@@ -22,7 +22,8 @@
                     },
                     {
                         "model": "NIKON Z 9",
-                        "serial": "3001111"
+                        "serial": "3001111",
+                        "offset": -1.25
                     }
                 ]
             },
