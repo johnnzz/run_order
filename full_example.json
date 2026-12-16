@@ -22,8 +22,7 @@
                 "cameras": [
                     {
                         "model": "Z8",
-                        "serial": "3006404",
-                        "offset": 1.5
+                        "serial": "3006404"
                     },
                     {
                         "model": "Z9",

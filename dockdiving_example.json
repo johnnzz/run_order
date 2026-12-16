@@ -18,8 +18,7 @@
                 "cameras": [
                     {
                         "model": "NIKON Z 8",
-                        "serial": "3000000",
-                        "offset": 2.0
+                        "serial": "3000000"
                     },
                     {
                         "model": "NIKON Z 9",
@@ -38,8 +37,7 @@
                 "cameras": [
                     {
                         "model": "Sony A9II",
-                        "serial": "777111",
-                        "offset": 0.5
+                        "serial": "777111"
                     }
                 ]
             },
